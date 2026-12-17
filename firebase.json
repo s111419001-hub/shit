@@ -1,0 +1,8 @@
+{
+  "firestore": [
+    {
+      "database": "ai-studio-cafnote-1d49da35-b367-460e-bb4b-558c19ca7f66",
+      "rules": "firestore.rules"
+    }
+  ]
+}
